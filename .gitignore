@@ -1,0 +1,14 @@
+# Ignore environment files
+.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore editor folders
+.vscode/
+.idea/
+
+# Ignore local server cache
+/vendor/
+node_modules/
